@@ -9,6 +9,7 @@ Practical, beginner-friendly resources to help small businesses answer customers
 - [AI customer support for small businesses](https://www.zorviqueai.space/ai-customer-support-for-small-business.html) — what AI support can do, where it helps, and what to consider before adopting it.
 - [Website live chat for small businesses](https://www.zorviqueai.space/website-live-chat-for-small-business.html) — how to plan a useful live-chat experience for website visitors.
 - [Customer support knowledge base](https://www.zorviqueai.space/customer-support-knowledge-base.html) — how to organize FAQs and support answers so customers can find information quickly.
+- [AI customer support launch checklist](guides/ai-customer-support-launch-checklist.md) — a practical checklist for choosing a first use case, preparing answers, setting boundaries, testing and measuring results.
 - [More resources](https://www.zorviqueai.space/resources.html) — additional resources from ZORVIQUE AI.
 
 ## A simple customer-support improvement checklist
